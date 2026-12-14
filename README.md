@@ -122,7 +122,7 @@ python3 plot_graph.py
 
 ## Performance
 
-From the checked-in backtest run (2020–2025, six-asset universe, 15-minute bars, $1M starting capital):
+From the checked-in backtest run (2020–2025, six-asset universe, 15-minute bars, \$1M starting capital):
 
 *This snapshot predates disabling `rank_dropped`/`cointegration_breakdown` as exit paths (`ENABLE_RANK_DROP_EXIT`/`ENABLE_COINT_STABILITY_EXIT` are now `False`, `z_decay` is the only exit firing) — re-run `vecm_main_intraday.py` to regenerate it against the current strategy before citing these numbers.*
 
@@ -146,3 +146,12 @@ Widening `entry_threshold` or adding slots increases trade count but degrades ri
 ## Capacity
 
 Run `python3 capacity_analysis_intraday.py` to populate `capacity_analysis_intraday.csv` — it sweeps AUM from $1M to $10B against the fixed trade trajectory above and reports the level at which market impact erodes CAGR to zero.
+
+---
+
+## Certificate
+
+Completed as a summer project under the **Finance and Economics Club, IIT Guwahati** (May 2026) — DIY Project Compendium 2026 (Quant · Hard track).
+
+- [View Certificate (Google Drive)](https://drive.google.com/file/d/1dNE3ZiMSSP-Mp-8RRf8rCkZ9mM1qY2Sg/view?usp=sharing)
+- [Official Verification (GiveMyCertificate)](https://verification.givemycertificate.com/v/0ef9437d-52ae-4b0e-bc52-fb32416a6b25)
